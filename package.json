@@ -8,13 +8,18 @@
     "test": "jest"
   },
   "dependencies": {
-    "cors": "^2.8.5",
-    "express": "^4.17.1",
-    "uuidv4": "^6.0.7"
+    "cors": "^2.8.6",
+    "express": "^4.22.3",
+    "uuidv4": "^6.2.13"
   },
   "devDependencies": {
-    "jest": "^25.2.6",
-    "nodemon": "^2.0.2",
-    "supertest": "^4.0.2"
+    "jest": "^30.5.2",
+    "nodemon": "^3.1.15",
+    "supertest": "^7.3.2"
+  },
+  "overrides": {
+    "glob": "^15.0.20",
+    "minimatch": "^11.0.31",
+    "uuid": "^11.1.1"
   }
 }
